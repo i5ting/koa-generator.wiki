@@ -14,3 +14,4 @@ Welcome to the koa-generator wiki!
 
 - https://github.com/koajs/mount 很好，然没用到
 - https://github.com/zedgu/surface rest api可参考
+- https://github.com/cnpm/koa-middlewares 可参考
