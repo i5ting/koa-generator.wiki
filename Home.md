@@ -17,3 +17,7 @@ Welcome to the koa-generator wiki!
 - https://github.com/cnpm/koa-middlewares 可参考
 - https://github.com/koajs/api-boilerplate/blob/master/index.js
 - https://github.com/dead-horse/koa-step-by-step
+
+## Koa Guide
+
+- https://github.com/koajs/koa/blob/master/docs/guide.md
